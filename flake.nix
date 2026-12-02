@@ -1,7 +1,7 @@
 {
   description = "A full NixOS system in a Podman container, rebuildable in place.";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
   outputs =
     { nixpkgs, ... }:
